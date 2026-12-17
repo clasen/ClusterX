@@ -1,0 +1,33 @@
+{
+  "name": "clusterx",
+  "version": "1.0.0",
+  "description": "Distribute TCP connections across Node.js and Bun workers with IP affinity, bounded queues and graceful shutdown.",
+  "license": "ISC",
+  "author": "Martin Clasen",
+  "keywords": ["cluster", "sticky-session", "tcp", "http", "https", "bun"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "engines": {
+    "node": ">=22",
+    "bun": ">=1.4.3"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p test",
+    "test": "node --test test/*.test.ts",
+    "test:bun": "bun test --isolate ./test"
+  },
+  "packageManager": "pnpm@12.3.4",
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "7.0.2"
+  }
+}

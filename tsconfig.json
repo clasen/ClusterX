@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+        "target": "es2024",
+        "lib": ["es2024"],
+        "module": "nodenext",
+        "types": ["node"],
+        "outDir": "dist",
+        "rootDir": ".",
+        "strict": true,
+        "erasableSyntaxOnly": true,
+        "verbatimModuleSyntax": true,
+        "rewriteRelativeImportExtensions": true,
+        "declaration": true,
+        "noEmitOnError": true
+    },
+    "include": ["*.ts"]
+}
